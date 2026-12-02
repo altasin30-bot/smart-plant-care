@@ -233,7 +233,7 @@ Student ID: 0432320005101182|
 Student ID: 0432320005101199| 
 **Sumiya Tabassum**
 Student ID: 0432320005101132| Section: 7C
-Course:Internet Of Thinks
+Course:Internet Of Things
 University: University of Information Technology and Sciences 
 
 ## License
