@@ -1,6 +1,6 @@
 # 🌱 Smart Plant Care
 
-An IoT-based **Money Plant monitoring and automatic watering system** built with an **ESP32**, **Firebase Realtime Database** and a responsive web dashboard.
+An IoT-based **Home Plant monitoring and automatic watering system** built with an **ESP32**, **Firebase Realtime Database** and a responsive web dashboard.
 
 The ESP32 reads soil moisture, temperature and humidity, controls a water pump through a relay, and syncs live with a website that can be opened from any phone or PC.
 
